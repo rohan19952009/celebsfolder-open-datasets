@@ -1,0 +1,36 @@
+{
+  "dataset": "nba-2026-27-salary-cap-apron-thresholds",
+  "title": "2026–27 NBA Salary Cap, Luxury Tax & Apron Thresholds",
+  "source_guide": "https://www.celebsfolder.com/nba-wnba-rising-stars-contract-tracker",
+  "publisher": "CelebsFolder (https://www.celebsfolder.com/)",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-11",
+  "record_count": 5,
+  "records": [
+    {
+      "2026–27 NBA Financial Line": "Minimum Team Salary (Floor)",
+      "Official Threshold": "$148,465,000",
+      "Operational Impact on Young Cores": "90% of cap; rebuilding rosters must reach this floor to share full league tax distributions."
+    },
+    {
+      "2026–27 NBA Financial Line": "Official Salary Cap",
+      "Official Threshold": "$164,961,000",
+      "Operational Impact on Young Cores": "Sets rookie-scale baselines and 25% ($41.24M) / 30% ($49.49M) max contract tiers."
+    },
+    {
+      "2026–27 NBA Financial Line": "Luxury Tax Level",
+      "Official Threshold": "$200,428,000",
+      "Operational Impact on Young Cores": "Teams above this line pay progressive tax penalties (and steeper repeater rates)."
+    },
+    {
+      "2026–27 NBA Financial Line": "First Apron Level",
+      "Official Threshold": "$209,015,000",
+      "Operational Impact on Young Cores": "Triggers sign-and-trade restrictions and limits incoming salary matching in trades."
+    },
+    {
+      "2026–27 NBA Financial Line": "Second Apron Level",
+      "Official Threshold": "$221,686,000",
+      "Operational Impact on Young Cores": "Bans aggregating contracts in trades, removes Taxpayer MLE, and freezes future picks — driving cap-relief trades."
+    }
+  ]
+}

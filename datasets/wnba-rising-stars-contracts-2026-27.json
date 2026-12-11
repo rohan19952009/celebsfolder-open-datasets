@@ -1,0 +1,53 @@
+{
+  "dataset": "wnba-rising-stars-contracts-2026-27",
+  "title": "2026–27 WNBA Rising Stars Rookie & Cap Ledger",
+  "source_guide": "https://www.celebsfolder.com/nba-wnba-rising-stars-contract-tracker",
+  "publisher": "CelebsFolder (https://www.celebsfolder.com/)",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-11",
+  "record_count": 6,
+  "records": [
+    {
+      "WNBA Tier / Rising Star": "Azzi Fudd (#1 Pick Scale)",
+      "Draft Class & Franchise": "2026 — #1 Overall (Dallas Wings)",
+      "Old Pre-CBA Scale": "~$76K–$79K",
+      "New 2026 CBA Base Salary": "$500,000 (Year 1)",
+      "Contract Structure & Accelerator Note": "Scales up to $646,360 in Year 4 (~6.5× jump vs. pre-CBA scale)"
+    },
+    {
+      "WNBA Tier / Rising Star": "2026 #2 & #3 Overall Picks",
+      "Draft Class & Franchise": "2026 First Round",
+      "Old Pre-CBA Scale": "~$74K–$76K",
+      "New 2026 CBA Base Salary": "$466,913 (#2) / $436,016 (#3)",
+      "Contract Structure & Accelerator Note": "First-round picks average roughly $386,000 under the new scale"
+    },
+    {
+      "WNBA Tier / Rising Star": "2026 Late 1st & Rounds 2–3",
+      "Draft Class & Franchise": "Picks 9–15 / Rounds 2–3",
+      "Old Pre-CBA Scale": "~$64K–$71K",
+      "New 2026 CBA Base Salary": "$289,133 (9–15) / $270,000 (R2–3)",
+      "Contract Structure & Accelerator Note": "Even 2nd/3rd-round minimum beats the old league supermax"
+    },
+    {
+      "WNBA Tier / Rising Star": "Paige Bueckers (Retro Reset)",
+      "Draft Class & Franchise": "2025 — #1 Overall (Dallas Wings)",
+      "Old Pre-CBA Scale": "~$78,831",
+      "New 2026 CBA Base Salary": "$550,000 (2026 adjusted)",
+      "Contract Structure & Accelerator Note": "Recalculated upward alongside Dallas teammate Azzi Fudd"
+    },
+    {
+      "WNBA Tier / Rising Star": "Caitlin Clark (Retro + EPIC)",
+      "Draft Class & Franchise": "2024 — #1 Overall (Indiana Fever)",
+      "Old Pre-CBA Scale": "~$76,535",
+      "New 2026 CBA Base Salary": "~$527K–$530K (~$579K w/ bonuses)",
+      "Contract Structure & Accelerator Note": "All-WNBA 1st Team unlocked EPIC early max extension path"
+    },
+    {
+      "WNBA Tier / Rising Star": "Angel Reese (Retro Reset)",
+      "Draft Class & Franchise": "2024 — #7 Overall (Chicago Sky)",
+      "Old Pre-CBA Scale": "~$73,439",
+      "New 2026 CBA Base Salary": "~$349,571 (2026 adjusted)",
+      "Contract Structure & Accelerator Note": "Adjusted upward under veteran-rookie transition formula"
+    }
+  ]
+}

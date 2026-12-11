@@ -1,0 +1,88 @@
+{
+  "dataset": "us-luxury-real-estate-tv-cast-licenses-2026",
+  "title": "US Luxury Real Estate TV Cast State Licenses & Roles (2026)",
+  "source_guide": "https://www.celebsfolder.com/us-luxury-real-estate-tv-cast-directory",
+  "publisher": "CelebsFolder (https://www.celebsfolder.com/)",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-11",
+  "record_count": 11,
+  "records": [
+    {
+      "Cast Member": "Jason Oppenheim",
+      "Primary TV Series": "Selling Sunset (S1–10)",
+      "State & License ID": "CA DRE #01863254 (Corp #01983697)",
+      "License Tier & Status": "Broker (Active)",
+      "Verified Brokerage / Notes": "President, The Oppenheim Group (also CA Bar #229710, inactive)"
+    },
+    {
+      "Cast Member": "Brett Oppenheim",
+      "Primary TV Series": "Selling Sunset (S1–10)",
+      "State & License ID": "CA DRE #01806667 (Corp #02117563)",
+      "License Tier & Status": "Broker (Active)",
+      "Verified Brokerage / Notes": "Founder, Oppenheim Real Estate (also CA Bar #229491, inactive)"
+    },
+    {
+      "Cast Member": "Mary Bonnet",
+      "Primary TV Series": "Selling Sunset (S1–9)",
+      "State & License ID": "CA DRE #01800489",
+      "License Tier & Status": "Salesperson (Active; exp. Aug 2028)",
+      "Verified Brokerage / Notes": "The Oppenheim Group, Inc."
+    },
+    {
+      "Cast Member": "Chrishell Stause",
+      "Primary TV Series": "Selling Sunset (S1–9)",
+      "State & License ID": "CA DRE #02013937",
+      "License Tier & Status": "Salesperson (Exited S10 cast)",
+      "Verified Brokerage / Notes": "Licensed under The Oppenheim Group during S1–9 tenure"
+    },
+    {
+      "Cast Member": "Christine Quinn",
+      "Primary TV Series": "Selling Sunset (S1–5, S10)",
+      "State & License ID": "CA DRE #01997645",
+      "License Tier & Status": "Salesperson (Expired May 25, 2024)",
+      "Verified Brokerage / Notes": "No responsible broker listed on CA DRE; returned to S10 cast Dec 2026"
+    },
+    {
+      "Cast Member": "Ryan Serhant",
+      "Primary TV Series": "Owning Manhattan (S1–2)",
+      "State & License ID": "NY #10301209394 (CA #02440323)",
+      "License Tier & Status": "Broker (Active; Corp NY #10991233724)",
+      "Verified Brokerage / Notes": "Founder & CEO, SERHANT. (14 states + D.C.)"
+    },
+    {
+      "Cast Member": "Eleonora Srugo",
+      "Primary TV Series": "Selling the City (S1)",
+      "State & License ID": "NY #10301223798",
+      "License Tier & Status": "Associate Broker / Agent (Active)",
+      "Verified Brokerage / Notes": "Team Lead, Douglas Elliman (NYC)"
+    },
+    {
+      "Cast Member": "Josh Altman",
+      "Primary TV Series": "Million Dollar Listing LA",
+      "State & License ID": "CA DRE #01764587",
+      "License Tier & Status": "Salesperson (Active)",
+      "Verified Brokerage / Notes": "Co-Founder, The Altman Brothers at Douglas Elliman ($9.5B+ sales)"
+    },
+    {
+      "Cast Member": "Josh Flagg",
+      "Primary TV Series": "Million Dollar Listing LA",
+      "State & License ID": "CA DRE #01470467",
+      "License Tier & Status": "Salesperson (Active; exp. Jun 2029)",
+      "Verified Brokerage / Notes": "Compass California, Inc. (Beverly Hills)"
+    },
+    {
+      "Cast Member": "Tracy Tutor",
+      "Primary TV Series": "Million Dollar Listing LA",
+      "State & License ID": "CA DRE #01326769",
+      "License Tier & Status": "Salesperson (Active; exp. Dec 2029)",
+      "Verified Brokerage / Notes": "Compass California, Inc. (former Douglas Elliman agent)"
+    },
+    {
+      "Cast Member": "Mauricio Umansky",
+      "Primary TV Series": "Buying Beverly Hills (S1–2)",
+      "State & License ID": "CA DRE #01222825",
+      "License Tier & Status": "Salesperson (Active)",
+      "Verified Brokerage / Notes": "Founder & CEO, The Agency (150+ global offices)"
+    }
+  ]
+}

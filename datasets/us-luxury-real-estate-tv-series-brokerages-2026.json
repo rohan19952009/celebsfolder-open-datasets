@@ -1,0 +1,53 @@
+{
+  "dataset": "us-luxury-real-estate-tv-series-brokerages-2026",
+  "title": "US Luxury Real Estate TV Series & Featured Brokerages (2026)",
+  "source_guide": "https://www.celebsfolder.com/us-luxury-real-estate-tv-cast-directory",
+  "publisher": "CelebsFolder (https://www.celebsfolder.com/)",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-11",
+  "record_count": 6,
+  "records": [
+    {
+      "TV Series & Network": "Selling Sunset (Netflix)",
+      "2026 Series Status": "Active — Season 10 (Dec 4, 2026; 100 eps)",
+      "Featured Brokerage": "The Oppenheim Group & Oppenheim Real Estate",
+      "Headquarters & Footprint": "West Hollywood; 5 offices (LA, OC, SD, Cabo, Dubai 2026)",
+      "Reported Sales Scale": "$5.3B+ cumulative closed sales ($500M+ active listings)"
+    },
+    {
+      "TV Series & Network": "Selling the OC (Netflix)",
+      "2026 Series Status": "On Indefinite Hiatus (4 seasons; S4 Nov 2025)",
+      "Featured Brokerage": "The Oppenheim Group (Newport Beach)",
+      "Headquarters & Footprint": "Corona del Mar / Orange County, CA",
+      "Reported Sales Scale": "Part of $5.3B+ combined brokerage volume"
+    },
+    {
+      "TV Series & Network": "Owning Manhattan (Netflix)",
+      "2026 Series Status": "Active — 2 Seasons (S2 Dec 5, 2025)",
+      "Featured Brokerage": "SERHANT.",
+      "Headquarters & Footprint": "SoHo, NYC; 14 states + D.C. (~1,500 agents)",
+      "Reported Sales Scale": "$7.13B verified annual firm volume (RealTrends); founder near $10B career"
+    },
+    {
+      "TV Series & Network": "Selling the City (Netflix)",
+      "2026 Series Status": "Premiered Jan 3, 2025 (Season 1)",
+      "Featured Brokerage": "Douglas Elliman (NYSE: DOUG)",
+      "Headquarters & Footprint": "New York City; ~5,800+ agents across NY, FL, CA, TX, CO, MA",
+      "Reported Sales Scale": "~$39.8B firm annual volume (~$1.8M avg transaction)"
+    },
+    {
+      "TV Series & Network": "Buying Beverly Hills (Netflix)",
+      "2026 Series Status": "Canceled Aug 2024 (2 seasons)",
+      "Featured Brokerage": "The Agency",
+      "Headquarters & Footprint": "Beverly Hills; 150+ offices across 14 countries",
+      "Reported Sales Scale": "Founder Mauricio Umansky near $6B career (~$2.5M avg side)"
+    },
+    {
+      "TV Series & Network": "Million Dollar Listing LA (Bravo)",
+      "2026 Series Status": "Long-running Bravo flagship",
+      "Featured Brokerage": "Douglas Elliman & Compass California",
+      "Headquarters & Footprint": "Beverly Hills / Los Angeles (+ South Florida expansion)",
+      "Reported Sales Scale": "Altman Brothers $9.5B+ career ($1.2B–$1.4B annually)"
+    }
+  ]
+}
