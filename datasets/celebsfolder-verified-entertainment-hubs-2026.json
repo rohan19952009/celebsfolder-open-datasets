@@ -3,13 +3,27 @@
   "license": "CC-BY-4.0",
   "source": "https://www.celebsfolder.com/",
   "updated_at": "2026-12-13",
-  "total_records": 35,
+  "total_records": 37,
   "records": [
     {
       "title": "Dancing With The Stars",
       "content_type": "tv_series",
       "canonical_slug": "dancing-with-the-stars",
       "canonical_url": "https://www.celebsfolder.com/tv-shows/dancing-with-the-stars",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Shark Tank",
+      "content_type": "tv_series",
+      "canonical_slug": "shark-tank",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/shark-tank",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Beyond The Tank",
+      "content_type": "tv_series",
+      "canonical_slug": "beyond-the-tank",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/beyond-the-tank",
       "last_verified_date": "2026-12-13"
     },
     {
@@ -39,13 +53,6 @@
       "canonical_slug": "the-summer-i-turned-pretty",
       "canonical_url": "https://www.celebsfolder.com/tv-shows/the-summer-i-turned-pretty",
       "last_verified_date": "2026-12-12"
-    },
-    {
-      "title": "Beyond The Tank",
-      "content_type": "tv_series",
-      "canonical_slug": "beyond-the-tank",
-      "canonical_url": "https://www.celebsfolder.com/tv-shows/beyond-the-tank",
-      "last_verified_date": "2026-12-13"
     },
     {
       "title": "Extreme Makeover Home Edition",
@@ -83,13 +90,6 @@
       "last_verified_date": "2026-12-12"
     },
     {
-      "title": "Shark Tank",
-      "content_type": "tv_series",
-      "canonical_slug": "shark-tank",
-      "canonical_url": "https://www.celebsfolder.com/tv-shows/shark-tank",
-      "last_verified_date": "2026-12-13"
-    },
-    {
       "title": "Stranger Things",
       "content_type": "tv_series",
       "canonical_slug": "stranger-things",
@@ -104,10 +104,24 @@
       "last_verified_date": "2026-12-13"
     },
     {
+      "title": "The Bear",
+      "content_type": "tv_series",
+      "canonical_slug": "the-bear",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/the-bear",
+      "last_verified_date": "2026-12-13"
+    },
+    {
       "title": "The Last Of Us",
       "content_type": "tv_series",
       "canonical_slug": "the-last-of-us",
       "canonical_url": "https://www.celebsfolder.com/tv-shows/the-last-of-us",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Voice",
+      "content_type": "tv_series",
+      "canonical_slug": "the-voice",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/the-voice",
       "last_verified_date": "2026-12-13"
     },
     {
@@ -151,6 +165,20 @@
       "canonical_slug": "the-summer-i-turned-pretty-the-movie",
       "canonical_url": "https://www.celebsfolder.com/movies/the-summer-i-turned-pretty-the-movie",
       "last_verified_date": "2026-12-12"
+    },
+    {
+      "title": "Wicked",
+      "content_type": "movie",
+      "canonical_slug": "wicked",
+      "canonical_url": "https://www.celebsfolder.com/movies/wicked",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Wicked For Good",
+      "content_type": "movie",
+      "canonical_slug": "wicked-for-good",
+      "canonical_url": "https://www.celebsfolder.com/movies/wicked-for-good",
+      "last_verified_date": "2026-12-13"
     },
     {
       "title": "A Long Winter",
@@ -234,20 +262,6 @@
       "content_type": "movie",
       "canonical_slug": "west-side-story",
       "canonical_url": "https://www.celebsfolder.com/movies/west-side-story",
-      "last_verified_date": "2026-12-13"
-    },
-    {
-      "title": "Wicked",
-      "content_type": "movie",
-      "canonical_slug": "wicked",
-      "canonical_url": "https://www.celebsfolder.com/movies/wicked",
-      "last_verified_date": "2026-12-13"
-    },
-    {
-      "title": "Wicked For Good",
-      "content_type": "movie",
-      "canonical_slug": "wicked-for-good",
-      "canonical_url": "https://www.celebsfolder.com/movies/wicked-for-good",
       "last_verified_date": "2026-12-13"
     }
   ]
