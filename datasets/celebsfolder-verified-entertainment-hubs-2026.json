@@ -1,0 +1,254 @@
+{
+  "dataset": "CelebsFolder Verified Film & Television Cast Hubs Directory (2026)",
+  "license": "CC-BY-4.0",
+  "source": "https://www.celebsfolder.com/",
+  "updated_at": "2026-12-13",
+  "total_records": 35,
+  "records": [
+    {
+      "title": "Dancing With The Stars",
+      "content_type": "tv_series",
+      "canonical_slug": "dancing-with-the-stars",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/dancing-with-the-stars",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Bridgerton",
+      "content_type": "tv_series",
+      "canonical_slug": "bridgerton",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/bridgerton",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Heartstopper",
+      "content_type": "tv_series",
+      "canonical_slug": "heartstopper",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/heartstopper",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Selling Sunset",
+      "content_type": "tv_series",
+      "canonical_slug": "selling-sunset",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/selling-sunset",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Summer I Turned Pretty",
+      "content_type": "tv_series",
+      "canonical_slug": "the-summer-i-turned-pretty",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/the-summer-i-turned-pretty",
+      "last_verified_date": "2026-12-12"
+    },
+    {
+      "title": "Beyond The Tank",
+      "content_type": "tv_series",
+      "canonical_slug": "beyond-the-tank",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/beyond-the-tank",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Extreme Makeover Home Edition",
+      "content_type": "tv_series",
+      "canonical_slug": "extreme-makeover-home-edition",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/extreme-makeover-home-edition",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Ginny Georgia",
+      "content_type": "tv_series",
+      "canonical_slug": "ginny-georgia",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/ginny-georgia",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "One Piece",
+      "content_type": "tv_series",
+      "canonical_slug": "one-piece",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/one-piece",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "One Piece Into The Grand Line",
+      "content_type": "tv_series",
+      "canonical_slug": "one-piece-into-the-grand-line",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/one-piece-into-the-grand-line",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Outer Banks",
+      "content_type": "tv_series",
+      "canonical_slug": "outer-banks",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/outer-banks",
+      "last_verified_date": "2026-12-12"
+    },
+    {
+      "title": "Shark Tank",
+      "content_type": "tv_series",
+      "canonical_slug": "shark-tank",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/shark-tank",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Stranger Things",
+      "content_type": "tv_series",
+      "canonical_slug": "stranger-things",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/stranger-things",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Baby Sitters Club",
+      "content_type": "tv_series",
+      "canonical_slug": "the-baby-sitters-club",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/the-baby-sitters-club",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Last Of Us",
+      "content_type": "tv_series",
+      "canonical_slug": "the-last-of-us",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/the-last-of-us",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Wednesday",
+      "content_type": "tv_series",
+      "canonical_slug": "wednesday",
+      "canonical_url": "https://www.celebsfolder.com/tv-shows/wednesday",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Avengers Doomsday",
+      "content_type": "movie",
+      "canonical_slug": "avengers-doomsday",
+      "canonical_url": "https://www.celebsfolder.com/movies/avengers-doomsday",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Mean Girls",
+      "content_type": "movie",
+      "canonical_slug": "mean-girls",
+      "canonical_url": "https://www.celebsfolder.com/movies/mean-girls",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Fantastic Four First Steps",
+      "content_type": "movie",
+      "canonical_slug": "the-fantastic-four-first-steps",
+      "canonical_url": "https://www.celebsfolder.com/movies/the-fantastic-four-first-steps",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Hunger Games Sunrise On The Reaping",
+      "content_type": "movie",
+      "canonical_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "canonical_url": "https://www.celebsfolder.com/movies/the-hunger-games-sunrise-on-the-reaping",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Summer I Turned Pretty The Movie",
+      "content_type": "movie",
+      "canonical_slug": "the-summer-i-turned-pretty-the-movie",
+      "canonical_url": "https://www.celebsfolder.com/movies/the-summer-i-turned-pretty-the-movie",
+      "last_verified_date": "2026-12-12"
+    },
+    {
+      "title": "A Long Winter",
+      "content_type": "movie",
+      "canonical_slug": "a-long-winter",
+      "canonical_url": "https://www.celebsfolder.com/movies/a-long-winter",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Avengers Secret Wars",
+      "content_type": "movie",
+      "canonical_slug": "avengers-secret-wars",
+      "canonical_url": "https://www.celebsfolder.com/movies/avengers-secret-wars",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Finding Ohana",
+      "content_type": "movie",
+      "canonical_slug": "finding-ohana",
+      "canonical_url": "https://www.celebsfolder.com/movies/finding-ohana",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Gladiator II",
+      "content_type": "movie",
+      "canonical_slug": "gladiator-ii",
+      "canonical_url": "https://www.celebsfolder.com/movies/gladiator-ii",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Heartstopper Forever",
+      "content_type": "movie",
+      "canonical_slug": "heartstopper-forever",
+      "canonical_url": "https://www.celebsfolder.com/movies/heartstopper-forever",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Pride And Prejudice",
+      "content_type": "movie",
+      "canonical_slug": "pride-and-prejudice",
+      "canonical_url": "https://www.celebsfolder.com/movies/pride-and-prejudice",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Red White Royal Blue",
+      "content_type": "movie",
+      "canonical_slug": "red-white-royal-blue",
+      "canonical_url": "https://www.celebsfolder.com/movies/red-white-royal-blue",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Red White Royal Wedding",
+      "content_type": "movie",
+      "canonical_slug": "red-white-royal-wedding",
+      "canonical_url": "https://www.celebsfolder.com/movies/red-white-royal-wedding",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Secret Headquarters",
+      "content_type": "movie",
+      "canonical_slug": "secret-headquarters",
+      "canonical_url": "https://www.celebsfolder.com/movies/secret-headquarters",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "The Angry Birds Movie 3",
+      "content_type": "movie",
+      "canonical_slug": "the-angry-birds-movie-3",
+      "canonical_url": "https://www.celebsfolder.com/movies/the-angry-birds-movie-3",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Warfare",
+      "content_type": "movie",
+      "canonical_slug": "warfare",
+      "canonical_url": "https://www.celebsfolder.com/movies/warfare",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "West Side Story",
+      "content_type": "movie",
+      "canonical_slug": "west-side-story",
+      "canonical_url": "https://www.celebsfolder.com/movies/west-side-story",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Wicked",
+      "content_type": "movie",
+      "canonical_slug": "wicked",
+      "canonical_url": "https://www.celebsfolder.com/movies/wicked",
+      "last_verified_date": "2026-12-13"
+    },
+    {
+      "title": "Wicked For Good",
+      "content_type": "movie",
+      "canonical_slug": "wicked-for-good",
+      "canonical_url": "https://www.celebsfolder.com/movies/wicked-for-good",
+      "last_verified_date": "2026-12-13"
+    }
+  ]
+}
