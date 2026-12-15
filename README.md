@@ -2,7 +2,7 @@
 
 Clean, primary-source CSV and JSON datasets maintained by the [CelebsFolder Editorial Desk](https://www.celebsfolder.com/) for entertainment journalists, business reporters, sports analysts, students, and researchers.
 
-## Included Datasets (9 Structured Tables · 105 Verified Records)
+## Included Datasets (10 Structured Tables · 115 Verified Records)
 
 | Dataset | Rows | Cols | Canonical Methodology & Full Guide | Formats |
 |---|---:|---:|---|---|
@@ -14,6 +14,7 @@ Clean, primary-source CSV and JSON datasets maintained by the [CelebsFolder Edit
 | **2026–27 NBA Salary Cap, Luxury Tax & Apron Thresholds** | 5 | 3 | [Read Full Guide](https://www.celebsfolder.com/nba-wnba-rising-stars-contract-tracker) | [CSV](datasets/nba-2026-27-salary-cap-apron-thresholds.csv) · [JSON](datasets/nba-2026-27-salary-cap-apron-thresholds.json) |
 | **2026–27 NBA Rising Stars Rookie Scale & Extension Ledger** | 9 | 5 | [Read Full Guide](https://www.celebsfolder.com/nba-wnba-rising-stars-contract-tracker) | [CSV](datasets/nba-rising-stars-contracts-2026-27.csv) · [JSON](datasets/nba-rising-stars-contracts-2026-27.json) |
 | **2026–27 WNBA Rising Stars Rookie & Cap Ledger** | 6 | 5 | [Read Full Guide](https://www.celebsfolder.com/nba-wnba-rising-stars-contract-tracker) | [CSV](datasets/wnba-rising-stars-contracts-2026-27.csv) · [JSON](datasets/wnba-rising-stars-contracts-2026-27.json) |
+| **US Fortune 500 CEOs & Business Leaders SEC Ledger (2026)** | 10 | 6 | [Mary Barra](https://www.celebsfolder.com/mary-barra) · [Gwynne Shotwell](https://www.celebsfolder.com/gwynne-shotwell) · [Ken Griffin](https://www.celebsfolder.com/ken-griffin) · [Marcus Lemonis](https://www.celebsfolder.com/marcus-lemonis) | [CSV](datasets/us-fortune500-ceos-and-business-leaders-sec-2026.csv) · [JSON](datasets/us-fortune500-ceos-and-business-leaders-sec-2026.json) |
 | **Verified Film & TV Cast Hubs Index (2026)** | 37 | 5 | [Wicked](https://www.celebsfolder.com/movies/wicked) · [The Bear](https://www.celebsfolder.com/tv-shows/the-bear) · [Fantastic Four](https://www.celebsfolder.com/movies/the-fantastic-four-first-steps) · [Shark Tank](https://www.celebsfolder.com/tv-shows/shark-tank) | [CSV](datasets/celebsfolder-verified-entertainment-hubs-2026.csv) · [JSON](datasets/celebsfolder-verified-entertainment-hubs-2026.json) |
 
 ## Verification Standard

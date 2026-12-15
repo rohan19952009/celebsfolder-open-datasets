@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Mary Barra",
+    "company_or_firm": "General Motors",
+    "role": "Chair & Chief Executive Officer",
+    "primary_verified_milestone": "$185B FY25 sales; Nov 2026 Nasdaq move; Dec 15, 2026 Form 8-K C-suite shakeup; Disney Compensation Chair",
+    "source_type": "SEC Form 8-K & DEF 14A",
+    "profile_url": "https://www.celebsfolder.com/mary-barra"
+  },
+  {
+    "name": "Gwynne Shotwell",
+    "company_or_firm": "SpaceX",
+    "role": "President & Chief Operating Officer",
+    "primary_verified_milestone": "Employee #11; guided $75B June 2026 Nasdaq IPO; $27.08B nine-month sales; Polaris Board; $290M gift",
+    "source_type": "SEC IPO Prospectus & Public Filings",
+    "profile_url": "https://www.celebsfolder.com/gwynne-shotwell"
+  },
+  {
+    "name": "Ken Griffin",
+    "company_or_firm": "Citadel / Citadel Securities",
+    "role": "Founder, CEO & Chairman",
+    "primary_verified_milestone": "$76B Citadel investment capital; $6.2B Park Avenue tower backing; $3B Sept 2026 Carnegie Mellon (CMU Miami) gift",
+    "source_type": "SEC Form ADV / 13F & CMU Press",
+    "profile_url": "https://www.celebsfolder.com/ken-griffin"
+  },
+  {
+    "name": "Larry Silverstein",
+    "company_or_firm": "Silverstein Properties",
+    "role": "Chairman & Real Estate Developer",
+    "primary_verified_milestone": "World Trade Center redevelopment leaseholder & Manhattan commercial portfolio",
+    "source_type": "Port Authority & NYC Property Records",
+    "profile_url": "https://www.celebsfolder.com/larry-silverstein"
+  },
+  {
+    "name": "Marcus Lemonis",
+    "company_or_firm": "Camping World / Beyond Inc.",
+    "role": "Chairman & Executive Leader",
+    "primary_verified_milestone": "Publicly traded RV retail & e-commerce executive leadership documented in SEC Form 10-K/8-K filings",
+    "source_type": "SEC EDGAR Form 10-K / 8-K",
+    "profile_url": "https://www.celebsfolder.com/marcus-lemonis"
+  },
+  {
+    "name": "Kathy Ireland",
+    "company_or_firm": "kathy ireland Worldwide (kiWW)",
+    "role": "Chair, CEO & Chief Designer",
+    "primary_verified_milestone": "Global brand licensing enterprise spanning home, lifestyle, and media divisions",
+    "source_type": "Official Corporate Releases & Forbes",
+    "profile_url": "https://www.celebsfolder.com/kathy-ireland"
+  },
+  {
+    "name": "Grant Cardone",
+    "company_or_firm": "Cardone Capital",
+    "role": "Founder & Real Estate Investor",
+    "primary_verified_milestone": "Multifamily real estate fund sponsor with Reg A+ / SEC Form 1-K filings",
+    "source_type": "SEC EDGAR Reg A+ Filings",
+    "profile_url": "https://www.celebsfolder.com/grant-cardone"
+  },
+  {
+    "name": "Neal Mohan",
+    "company_or_firm": "YouTube (Alphabet Inc.)",
+    "role": "Chief Executive Officer",
+    "primary_verified_milestone": "Leads YouTube global platform & creator monetization under Alphabet Inc.",
+    "source_type": "Alphabet SEC Form 10-K & Official Bio",
+    "profile_url": "https://www.celebsfolder.com/neal-mohan"
+  },
+  {
+    "name": "Lidiane Jones",
+    "company_or_firm": "Bumble Inc. / Slack (former CEO)",
+    "role": "Technology Chief Executive",
+    "primary_verified_milestone": "Former Slack CEO & Bumble CEO executive tenure recorded in SEC filings",
+    "source_type": "SEC Form 8-K & Corporate Press",
+    "profile_url": "https://www.celebsfolder.com/lidiane-jones"
+  },
+  {
+    "name": "Craig Jelinek",
+    "company_or_firm": "Costco Wholesale Corporation",
+    "role": "Former CEO & Board Director",
+    "primary_verified_milestone": "Led Costco Wholesale expansion as CEO (2012–2023) per SEC DEF 14A proxy filings",
+    "source_type": "SEC EDGAR DEF 14A",
+    "profile_url": "https://www.celebsfolder.com/craig-jelinek"
+  }
+]
